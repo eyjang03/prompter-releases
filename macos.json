@@ -1,15 +1,15 @@
 {
-  "version": "0.2.10",
-  "release": "0.2.10-094d7b0",
+  "version": "0.2.11",
+  "release": "0.2.11-e3b8ada",
   "architecture": "arm64",
   "minimumMacOS": "26.0",
-  "url": "https://github.com/eyjang03/prompter-releases/releases/download/v0.2.10/Prompter_0.2.10-094d7b0_arm64.zip",
-  "bytes": 6986505,
-  "sha256": "5fe2314b30bd90fcf2a60f79b385f1db37b05aa11047a6b4b7a7296b1d2b40e8",
+  "url": "https://github.com/eyjang03/prompter-releases/releases/download/v0.2.11/Prompter_0.2.11-e3b8ada_arm64.zip",
+  "bytes": 6991405,
+  "sha256": "5d6c5fad9a7fcba6a794566bf5212825e6bf1f7094af4e13df2913b92e27b621",
   "dmg": {
-    "url": "https://github.com/eyjang03/prompter-releases/releases/download/v0.2.10/Prompter_0.2.10-094d7b0_arm64.dmg",
-    "bytes": 7371279,
-    "sha256": "030acce0e9fc0317f28e0424568211dfb11212dc69be8bc41c0a7873227109bc"
+    "url": "https://github.com/eyjang03/prompter-releases/releases/download/v0.2.11/Prompter_0.2.11-e3b8ada_arm64.dmg",
+    "bytes": 7378637,
+    "sha256": "27495ae773a05436f19d413af401fa82baf1603da27047a9c42959f202f81133"
   },
-  "publishedAt": "2026-11-30T01:57:40Z"
+  "publishedAt": "2026-12-01T19:31:14Z"
 }
